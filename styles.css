@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: rgb(223, 114, 201);
+}
+.inicio{
+    background: rgb(181, 4, 128);
+    padding: 20px;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+}
+.container{
+    background: rgb(202, 49, 179);
+    margin: 24px;
+    padding: 24px;
+    border: 4px;
+}
+.cards{
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    margin-top: 24px;
+}
+.card{
+    flex: 1;
+    background: yellow;
+    padding: 40px 0;
+    text-align: center;
+    border-radius: 6px;
+    font-size: 20px;
+    font-weight: bold;
+}
